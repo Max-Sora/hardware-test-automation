@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.tools/
+build/
+/logs/
+outputs/
+waves/
+raw/*.xml
+raw/coverage*.csv
+*.vcd
+*.kicad_prl
+*.s2p
+pdk/
