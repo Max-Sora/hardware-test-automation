@@ -31,7 +31,7 @@ The synthetic set uses three loads and five repeats per channel. The replay samp
 
 A separate replay imported 20 samples from each of nine steady-state windows in the buck converter study. The largest absolute difference between a sampled mean and its full-window mean was 3.91 µV. Sparse sampling still missed ripple peaks.
 
-The replay is a local snapshot of the [buck converter study](https://soramax.xyz/hardware/buck/). Both inputs are bundled.
+The replay is a local snapshot of the [buck converter study](https://github.com/Max-Sora/buck-converter-pcb). Both inputs are bundled.
 
 [![Fifteen ADC minus meter differences for device A at three loads, all 12 mV above zero.](docs/images/offset.svg)](docs/images/offset.svg)
 
